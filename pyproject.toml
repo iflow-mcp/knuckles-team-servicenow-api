@@ -3,7 +3,7 @@ requires = ["setuptools>=80.9.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "servicenow-api"
+name = "iflow-mcp_knuckles-team-servicenow-api"
 version = "1.6.4"
 description = "Python ServiceNow API Wrapper"
 readme = "README.md"
